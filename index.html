@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Laboratorio 19 - PokeAPI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Laboratorio 19 - PokeAPI</h1>
+
+<!-- BOTONES DE EJECUCIÓN -->
+<div id="buttons">
+<button onclick="ej3()">3) Pedir ID y mostrar nombre</button>
+<button onclick="ej4()">4) Pikachu (.then)</button>
+<button onclick="ej5()">5) Pikachu (async/await)</button>
+<button onclick="ej6()">6) Sprite Charizard</button>
+<button onclick="ej7()">7) Primeros 20 Pokémon</button>
+<button onclick="ej8()">8) Pokémon aleatorio</button>
+</div>
+
+<!-- CARD GENERAL -->
+<div id="card"></div>
+
+<!-- BUSCADOR VISUAL -->
+<h2>9) Buscador visual</h2>
+<input id="buscar9" placeholder="ID o nombre">
+<button onclick="ej9()">Buscar</button>
+<div id="card9" class="card"></div>
+
+<!-- LISTA DEL 1 AL 10 -->
+<h2>10) Pokémon 1 al 10</h2>
+<div id="lista10" class="grid"></div>
+
+<!-- TIPOS -->
+<h2>11) Mostrar tipos</h2>
+<input id="buscar11" placeholder="ID o nombre">
+<button onclick="ej11()">Buscar</button>
+<div id="card11" class="card"></div>
+
+<!-- STATS -->
+<h2>12-13) Stats del Pokémon</h2>
+<input id="buscar13" placeholder="ID o nombre">
+<button onclick="ej13()">Mostrar Stats</button>
+<div id="stats13"></div>
+
+<!-- CARROUSEL 1–12 -->
+<h2>14) Carrousel (1–12)</h2>
+<div id="carousel" class="grid"></div>
+<div>
+<button onclick="prevPage()">Anterior</button>
+<button onclick="nextPage()">Siguiente</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
